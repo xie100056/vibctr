@@ -1,0 +1,56 @@
+{
+  "item": {
+    "id": "vibctr",
+    "restype": "canopus",
+    "name": "震动控制",
+    "description": "售价2.78，小米手环canopus模块，使用线性马达播放音乐，与vib_player搭配使用。因硬件限制，可能出现音质不好等情况，与本开发者无关，在使用此模块时造成马达损坏与本开开发者无关\nqq:3990357465",
+    "preview": [
+      "media/震动音乐后端模块宣传图.webp",
+      "media/深色模块设置界面.webp",
+      "media/vibctr 中文智能手表设置界面.webp"
+    ],
+    "icon": "media/黑白震动智能手环图标.webp",
+    "cover": "media/震动音乐后端模块东方心经.webp",
+    "author": [
+      {
+        "name": "xieweisheng",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "购买链接",
+      "url": "https://ifdian.net/item/63529d70eb9911f1ab36525400c8052f",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/vibctr-1.1.0.canopus",
+      "versionCode": 11,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "vib_player"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
+  }
+}
